@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Controlled degradation of crack images: code, pre-specification and results"
+authors:
+  - family-names: Abtahi
+    given-names: Seyed Farhad
+    orcid: "https://orcid.org/0009-0007-8865-2300"
+    affiliation: "Independent Researcher, Istanbul, Türkiye"
+license:
+  - MIT
+  - CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-03
+type: software
+repository-code: "https://github.com/far-reach/degradation-study"
+keywords:
+  - crack detection
+  - domain shift
+  - image degradation
+  - inspection reliability
+  - false calls
+references:
+  - type: software
+    title: "Source dependence of probability of detection in learned crack segmentation: code, splits, results and predicted masks"
+    authors:
+      - family-names: Abtahi
+        given-names: Seyed Farhad
+    version: 1.0.0
+    doi: 10.5281/zenodo.24722044
+  - type: software
+    title: "Label-free signs of reliability loss in learned crack detectors on unseen sources: code, pre-specification and results"
+    authors:
+      - family-names: Abtahi
+        given-names: Seyed Farhad
+    version: 1.0.0
+    doi: 10.5281/zenodo.24761195

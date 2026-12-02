@@ -1,0 +1,110 @@
+{
+ "source_medians": {
+  "CFD": {
+   "offset": 0.65,
+   "bg_chroma": 1.46,
+   "spread": 5.15,
+   "n": 24
+  },
+  "Ceramic": {
+   "offset": 0.61,
+   "bg_chroma": 5.14,
+   "spread": 15.78,
+   "n": 20
+  },
+  "Crack500": {
+   "offset": 0.77,
+   "bg_chroma": 1.4,
+   "spread": 5.41,
+   "n": 628
+  },
+  "DeepCrack": {
+   "offset": 1.97,
+   "bg_chroma": 3.15,
+   "spread": 7.61,
+   "n": 89
+  },
+  "Masonry": {
+   "offset": 8.91,
+   "bg_chroma": 20.14,
+   "spread": 56.44,
+   "n": 48
+  },
+  "Volker": {
+   "offset": 0.54,
+   "bg_chroma": 1.97,
+   "spread": 6.95,
+   "n": 85
+  }
+ },
+ "N1_effect": {
+  "CFD": {
+   "T135": -0.016,
+   "T180": 0.018,
+   "T_mean5": -0.026
+  },
+  "Ceramic": {
+   "T135": 0.048,
+   "T180": 0.036,
+   "T_mean5": 0.053
+  },
+  "Crack500": {
+   "T135": 0.061,
+   "T180": 0.07,
+   "T_mean5": 0.035
+  },
+  "DeepCrack": {
+   "T135": 0.063,
+   "T180": 0.048,
+   "T_mean5": 0.04
+  },
+  "Masonry": {
+   "T135": 0.538,
+   "T180": 0.543,
+   "T_mean5": 0.37
+  },
+  "Volker": {
+   "T135": 0.026,
+   "T180": 0.028,
+   "T_mean5": 0.008
+  }
+ },
+ "spearman": {
+  "offset vs T135": {
+   "all6": 0.829,
+   "without_Masonry": 0.7
+  },
+  "offset vs T180": {
+   "all6": 0.771,
+   "without_Masonry": 0.6
+  },
+  "offset vs T_mean5": {
+   "all6": 0.543,
+   "without_Masonry": 0.2
+  },
+  "bg_chroma vs T135": {
+   "all6": 0.543,
+   "without_Masonry": 0.2
+  },
+  "bg_chroma vs T180": {
+   "all6": 0.371,
+   "without_Masonry": -0.1
+  },
+  "bg_chroma vs T_mean5": {
+   "all6": 0.829,
+   "without_Masonry": 0.7
+  },
+  "spread vs T135": {
+   "all6": 0.714,
+   "without_Masonry": 0.5
+  },
+  "spread vs T180": {
+   "all6": 0.6,
+   "without_Masonry": 0.3
+  },
+  "spread vs T_mean5": {
+   "all6": 0.943,
+   "without_Masonry": 0.9
+  }
+ }
+}

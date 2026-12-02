@@ -1,0 +1,17 @@
+{
+  "n_images": 1145,
+  "median_corr_length_px": 3.0,
+  "texture_sigma_px": 1.5,
+  "per_source_median_corr_length_px": {
+    "CFD": 2.0,
+    "Ceramic": 5.5,
+    "Crack500": 3.0,
+    "CrackTree200": 1.0,
+    "DeepCrack": 4.0,
+    "GAPS384": 2.0,
+    "Masonry": 8.0,
+    "Rissbilder": 2.0,
+    "SDNET2018": 4.0,
+    "Volker": 2.0
+  }
+}

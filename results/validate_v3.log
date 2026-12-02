@@ -1,0 +1,221 @@
+done CFD
+C:\research\article-v3\degradation-study\src\perturb.py:89: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 1586 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:89: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 967 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 1 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 23 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 8 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+done Ceramic
+done Crack500
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 5 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 50 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 4 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 11 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+done DeepCrack
+done GAPS384
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 43 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 1027 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 12 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 109 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 1547 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 72 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 1485 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 1196 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 1869 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 9 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 260 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 3288 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 237 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 2406 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 320 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 3235 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 13 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 556 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 4131 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 3 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 326 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 3133 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 14 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 695 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 4474 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 24 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 863 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 4812 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 27 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 250 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 147 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 7 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 93 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 42 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 213 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+C:\research\article-v3\degradation-study\src\perturb.py:53: UserWarning: Conversion from CIE-LAB, via XYZ to sRGB color space resulted in 87 negative Z values that have been clipped to zero
+  return _to_uint8(color.lab2rgb(lab))
+done Masonry
+done Volker
+{
+ "texture_sigma_px": 1.5,
+ "n_images": 244,
+ "flags": [
+  "bandpass_contrast under I at k=3 on CFD: ratio 0.69",
+  "bandpass_contrast under I at k=4 on CFD: ratio 0.86",
+  "bandpass_contrast under I at k=5 on CFD: ratio 0.96",
+  "bandpass_contrast under I at k=2 on GAPS384: ratio 0.68",
+  "bandpass_contrast under I at k=3 on GAPS384: ratio 0.67",
+  "bandpass_contrast under I at k=4 on GAPS384: ratio 0.60",
+  "bandpass_contrast under I at k=5 on GAPS384: ratio 0.56",
+  "bandpass_contrast under I at k=3 on Volker: ratio 0.54",
+  "bandpass_contrast under I at k=4 on Volker: ratio 0.64",
+  "bandpass_contrast under I at k=5 on Volker: ratio 0.74",
+  "noise_immerkaer under B at k=2 on CFD: ratio 1.16",
+  "noise_immerkaer under B at k=3 on CFD: ratio 0.72",
+  "noise_immerkaer under C at k=2 on CFD: ratio 0.81",
+  "noise_immerkaer under B at k=2 on Crack500: ratio 3.57",
+  "noise_immerkaer under B at k=3 on Crack500: ratio 2.10",
+  "noise_immerkaer under B at k=4 on Crack500: ratio 1.28",
+  "noise_immerkaer under B at k=5 on Crack500: ratio 0.79",
+  "noise_immerkaer under C at k=2 on Crack500: ratio 2.74",
+  "noise_immerkaer under C at k=3 on Crack500: ratio 1.51",
+  "noise_immerkaer under C at k=4 on Crack500: ratio 0.97",
+  "noise_immerkaer under C at k=5 on Crack500: ratio 0.66",
+  "noise_immerkaer under B at k=2 on DeepCrack: ratio 0.79",
+  "noise_immerkaer under B at k=3 on DeepCrack: ratio 0.57",
+  "noise_immerkaer under C at k=2 on DeepCrack: ratio 0.66",
+  "noise_immerkaer under B at k=2 on GAPS384: ratio 2.08",
+  "noise_immerkaer under B at k=3 on GAPS384: ratio 1.27",
+  "noise_immerkaer under B at k=4 on GAPS384: ratio 0.79",
+  "noise_immerkaer under C at k=2 on GAPS384: ratio 1.53",
+  "noise_immerkaer under C at k=3 on GAPS384: ratio 0.89",
+  "noise_immerkaer under C at k=4 on GAPS384: ratio 0.60"
+ ],
+ "range": {
+  "B": {
+   "real_source_medians": {
+    "CFD": 0.2129,
+    "Ceramic": 0.367,
+    "Crack500": 0.3089,
+    "DeepCrack": 0.2678,
+    "GAPS384": 0.2122,
+    "Masonry": 0.4767,
+    "Volker": 0.2223
+   },
+   "top_dose_medians": {
+    "CFD": 0.5509,
+    "Ceramic": 0.779,
+    "Crack500": 0.7822,
+    "DeepCrack": 0.7865,
+    "GAPS384": 0.5894,
+    "Masonry": 0.811,
+    "Volker": 0.6069
+   },
+   "top_dose_beyond_real_range": true
+  },
+  "C": {
+   "real_source_medians": {
+    "CFD": 0.0235,
+    "Ceramic": 0.0987,
+    "Crack500": 0.1065,
+    "DeepCrack": 0.1021,
+    "GAPS384": 0.0459,
+    "Masonry": 0.147,
+    "Volker": 0.0304
+   },
+   "top_dose_medians": {
+    "CFD": 0.0044,
+    "Ceramic": 0.0184,
+    "Crack500": 0.0193,
+    "DeepCrack": 0.0194,
+    "GAPS384": 0.0082,
+    "Masonry": 0.0271,
+    "Volker": 0.0055
+   },
+   "top_dose_beyond_real_range": false
+  },
+  "X": {
+   "real_source_medians": {
+    "CFD": 0.0191,
+    "Ceramic": 0.006,
+    "Crack500": 0.0384,
+    "DeepCrack": 0.0177,
+    "GAPS384": 0.0272,
+    "Masonry": 0.0058,
+    "Volker": 0.0112
+   },
+   "top_dose_medians": {
+    "CFD": 0.0818,
+    "Ceramic": 0.0772,
+    "Crack500": 0.086,
+    "DeepCrack": 0.0801,
+    "GAPS384": 0.0811,
+    "Masonry": 0.0766,
+    "Volker": 0.0801
+   },
+   "top_dose_beyond_real_range": true
+  },
+  "I": {
+   "real_source_medians": {
+    "CFD": 1.4016,
+    "Ceramic": 0.7695,
+    "Crack500": 0.1474,
+    "DeepCrack": 0.2351,
+    "GAPS384": 8.8322,
+    "Masonry": 0.2558,
+    "Volker": 4.1749
+   },
+   "top_dose_medians": {
+    "CFD": 43.1161,
+    "Ceramic": 10.0716,
+    "Crack500": 6.5274,
+    "DeepCrack": 7.0514,
+    "GAPS384": 35.4045,
+    "Masonry": 4.0506,
+    "Volker": 39.6226
+   },
+   "top_dose_beyond_real_range": false
+  }
+ }
+}
+non-monotonic medians: none
+max image violation share: 0.3

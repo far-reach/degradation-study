@@ -1,0 +1,149 @@
+{
+  "source": "CFD",
+  "n_images": 24,
+  "device": "cuda",
+  "per_family_dose_s": {
+    "B:0.75": {
+      "perturb_s": 0.14,
+      "infer_s": 1.02
+    },
+    "B:1.25": {
+      "perturb_s": 0.17,
+      "infer_s": 0.12
+    },
+    "B:2.0": {
+      "perturb_s": 0.18,
+      "infer_s": 0.12
+    },
+    "B:3.0": {
+      "perturb_s": 0.22,
+      "infer_s": 0.11
+    },
+    "B:4.0": {
+      "perturb_s": 0.25,
+      "infer_s": 0.11
+    },
+    "C:0.7": {
+      "perturb_s": 0.9,
+      "infer_s": 0.12
+    },
+    "C:0.55": {
+      "perturb_s": 0.87,
+      "infer_s": 0.12
+    },
+    "C:0.4": {
+      "perturb_s": 0.85,
+      "infer_s": 0.12
+    },
+    "C:0.28": {
+      "perturb_s": 0.84,
+      "infer_s": 0.12
+    },
+    "C:0.18": {
+      "perturb_s": 0.89,
+      "infer_s": 0.13
+    },
+    "X:3": {
+      "perturb_s": 0.94,
+      "infer_s": 0.13
+    },
+    "X:6": {
+      "perturb_s": 0.91,
+      "infer_s": 0.12
+    },
+    "X:10": {
+      "perturb_s": 0.93,
+      "infer_s": 0.13
+    },
+    "X:15": {
+      "perturb_s": 0.89,
+      "infer_s": 0.13
+    },
+    "X:22": {
+      "perturb_s": 0.91,
+      "infer_s": 0.12
+    },
+    "I:0.2": {
+      "perturb_s": 0.83,
+      "infer_s": 0.13
+    },
+    "I:0.4": {
+      "perturb_s": 0.82,
+      "infer_s": 0.12
+    },
+    "I:0.55": {
+      "perturb_s": 0.82,
+      "infer_s": 0.12
+    },
+    "I:0.7": {
+      "perturb_s": 0.82,
+      "infer_s": 0.13
+    },
+    "I:0.85": {
+      "perturb_s": 0.82,
+      "infer_s": 0.12
+    },
+    "R:0.75": {
+      "perturb_s": 0.03,
+      "infer_s": 0.12
+    },
+    "R:0.5": {
+      "perturb_s": 0.02,
+      "infer_s": 0.12
+    },
+    "R:0.35": {
+      "perturb_s": 0.02,
+      "infer_s": 0.12
+    },
+    "R:0.25": {
+      "perturb_s": 0.02,
+      "infer_s": 0.12
+    },
+    "R:0.15": {
+      "perturb_s": 0.02,
+      "infer_s": 0.12
+    },
+    "N1:30": {
+      "perturb_s": 0.86,
+      "infer_s": 0.13
+    },
+    "N1:60": {
+      "perturb_s": 0.85,
+      "infer_s": 0.12
+    },
+    "N1:90": {
+      "perturb_s": 0.86,
+      "infer_s": 0.13
+    },
+    "N1:135": {
+      "perturb_s": 0.86,
+      "infer_s": 0.12
+    },
+    "N1:180": {
+      "perturb_s": 0.85,
+      "infer_s": 0.12
+    },
+    "N2:95": {
+      "perturb_s": 0.03,
+      "infer_s": 0.12
+    },
+    "N2:85": {
+      "perturb_s": 0.02,
+      "infer_s": 0.12
+    },
+    "N2:70": {
+      "perturb_s": 0.02,
+      "infer_s": 0.12
+    },
+    "N2:50": {
+      "perturb_s": 0.02,
+      "infer_s": 0.12
+    },
+    "N2:30": {
+      "perturb_s": 0.02,
+      "infer_s": 0.12
+    }
+  },
+  "total_s": 23.7,
+  "s_per_image_per_dose": 0.0282
+}

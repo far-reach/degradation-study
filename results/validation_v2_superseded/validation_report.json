@@ -1,0 +1,246 @@
+{
+  "texture_sigma_px": 1.5,
+  "n_images": 244,
+  "monotonicity": {
+    "B:CFD": {
+      "median_monotonic": true,
+      "share_images_violating": 0.25
+    },
+    "B:Ceramic": {
+      "median_monotonic": true,
+      "share_images_violating": 0.1
+    },
+    "B:Crack500": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "B:DeepCrack": {
+      "median_monotonic": true,
+      "share_images_violating": 0.025
+    },
+    "B:GAPS384": {
+      "median_monotonic": true,
+      "share_images_violating": 0.3
+    },
+    "B:Masonry": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "B:Volker": {
+      "median_monotonic": true,
+      "share_images_violating": 0.075
+    },
+    "C:CFD": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "C:Ceramic": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "C:Crack500": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "C:DeepCrack": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "C:GAPS384": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "C:Masonry": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "C:Volker": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "X:CFD": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "X:Ceramic": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "X:Crack500": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "X:DeepCrack": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "X:GAPS384": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "X:Masonry": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "X:Volker": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "I:CFD": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "I:Ceramic": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "I:Crack500": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "I:DeepCrack": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "I:GAPS384": {
+      "median_monotonic": true,
+      "share_images_violating": 0.025
+    },
+    "I:Masonry": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "I:Volker": {
+      "median_monotonic": true,
+      "share_images_violating": 0.025
+    }
+  },
+  "flags": [
+    "blur_crete under X at k=2 on Masonry: ratio 1.41",
+    "blur_crete under X at k=3 on Masonry: ratio 0.87",
+    "blur_crete under X at k=4 on Masonry: ratio 0.62",
+    "blur_crete under X at k=5 on Masonry: ratio 0.56",
+    "bandpass_contrast under X at k=2 on CFD: ratio 2.04",
+    "bandpass_contrast under X at k=3 on CFD: ratio 3.05",
+    "bandpass_contrast under X at k=4 on CFD: ratio 4.33",
+    "bandpass_contrast under X at k=5 on CFD: ratio 5.74",
+    "bandpass_contrast under X at k=5 on Ceramic: ratio 0.72",
+    "bandpass_contrast under X at k=5 on Crack500: ratio 0.68",
+    "bandpass_contrast under X at k=4 on DeepCrack: ratio 0.51",
+    "bandpass_contrast under X at k=5 on DeepCrack: ratio 0.67",
+    "bandpass_contrast under X at k=2 on GAPS384: ratio 1.53",
+    "bandpass_contrast under X at k=3 on GAPS384: ratio 2.15",
+    "bandpass_contrast under X at k=4 on GAPS384: ratio 2.65",
+    "bandpass_contrast under X at k=5 on GAPS384: ratio 3.32",
+    "bandpass_contrast under X at k=2 on Volker: ratio 1.54",
+    "bandpass_contrast under X at k=3 on Volker: ratio 2.43",
+    "bandpass_contrast under X at k=4 on Volker: ratio 3.47",
+    "bandpass_contrast under X at k=5 on Volker: ratio 4.69",
+    "noise_immerkaer under B at k=2 on CFD: ratio 1.16",
+    "noise_immerkaer under B at k=3 on CFD: ratio 0.72",
+    "noise_immerkaer under C at k=2 on CFD: ratio 0.81",
+    "noise_immerkaer under B at k=2 on Crack500: ratio 3.57",
+    "noise_immerkaer under B at k=3 on Crack500: ratio 2.10",
+    "noise_immerkaer under B at k=4 on Crack500: ratio 1.28",
+    "noise_immerkaer under B at k=5 on Crack500: ratio 0.79",
+    "noise_immerkaer under C at k=2 on Crack500: ratio 2.74",
+    "noise_immerkaer under C at k=3 on Crack500: ratio 1.51",
+    "noise_immerkaer under C at k=4 on Crack500: ratio 0.97",
+    "noise_immerkaer under C at k=5 on Crack500: ratio 0.66",
+    "noise_immerkaer under B at k=2 on DeepCrack: ratio 0.79",
+    "noise_immerkaer under B at k=3 on DeepCrack: ratio 0.57",
+    "noise_immerkaer under C at k=2 on DeepCrack: ratio 0.66",
+    "noise_immerkaer under B at k=2 on GAPS384: ratio 2.08",
+    "noise_immerkaer under B at k=3 on GAPS384: ratio 1.27",
+    "noise_immerkaer under B at k=4 on GAPS384: ratio 0.79",
+    "noise_immerkaer under C at k=2 on GAPS384: ratio 1.53",
+    "noise_immerkaer under C at k=3 on GAPS384: ratio 0.89",
+    "noise_immerkaer under C at k=4 on GAPS384: ratio 0.60"
+  ],
+  "range": {
+    "B": {
+      "real_source_medians": {
+        "CFD": 0.2129,
+        "Ceramic": 0.367,
+        "Crack500": 0.3089,
+        "DeepCrack": 0.2678,
+        "GAPS384": 0.2122,
+        "Masonry": 0.4767,
+        "Volker": 0.2223
+      },
+      "top_dose_medians": {
+        "CFD": 0.5509,
+        "Ceramic": 0.779,
+        "Crack500": 0.7822,
+        "DeepCrack": 0.7865,
+        "GAPS384": 0.5894,
+        "Masonry": 0.811,
+        "Volker": 0.6069
+      },
+      "top_dose_beyond_real_range": true
+    },
+    "C": {
+      "real_source_medians": {
+        "CFD": 0.0329,
+        "Ceramic": 0.123,
+        "Crack500": 0.1484,
+        "DeepCrack": 0.1301,
+        "GAPS384": 0.0634,
+        "Masonry": 0.1803,
+        "Volker": 0.0411
+      },
+      "top_dose_medians": {
+        "CFD": 0.0061,
+        "Ceramic": 0.0232,
+        "Crack500": 0.0269,
+        "DeepCrack": 0.025,
+        "GAPS384": 0.0113,
+        "Masonry": 0.0321,
+        "Volker": 0.0078
+      },
+      "top_dose_beyond_real_range": true
+    },
+    "X": {
+      "real_source_medians": {
+        "CFD": 0.0191,
+        "Ceramic": 0.006,
+        "Crack500": 0.0384,
+        "DeepCrack": 0.0177,
+        "GAPS384": 0.0272,
+        "Masonry": 0.0058,
+        "Volker": 0.0112
+      },
+      "top_dose_medians": {
+        "CFD": 0.0818,
+        "Ceramic": 0.0772,
+        "Crack500": 0.086,
+        "DeepCrack": 0.0801,
+        "GAPS384": 0.0811,
+        "Masonry": 0.0766,
+        "Volker": 0.0801
+      },
+      "top_dose_beyond_real_range": true
+    },
+    "I": {
+      "real_source_medians": {
+        "CFD": 0.7913,
+        "Ceramic": 0.5744,
+        "Crack500": 0.0703,
+        "DeepCrack": 0.1573,
+        "GAPS384": 3.9432,
+        "Masonry": 0.1981,
+        "Volker": 2.4664
+      },
+      "top_dose_medians": {
+        "CFD": 28.1466,
+        "Ceramic": 5.3704,
+        "Crack500": 2.793,
+        "DeepCrack": 3.8924,
+        "GAPS384": 19.1198,
+        "Masonry": 2.3717,
+        "Volker": 24.3831
+      },
+      "top_dose_beyond_real_range": false
+    }
+  }
+}

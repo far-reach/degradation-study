@@ -1,0 +1,307 @@
+{
+  "texture_sigma_px": 1.5,
+  "n_images": 244,
+  "monotonicity": {
+    "B:CFD": {
+      "median_monotonic": false,
+      "share_images_violating": 0.917
+    },
+    "B:Ceramic": {
+      "median_monotonic": true,
+      "share_images_violating": 0.2
+    },
+    "B:Crack500": {
+      "median_monotonic": true,
+      "share_images_violating": 0.2
+    },
+    "B:DeepCrack": {
+      "median_monotonic": true,
+      "share_images_violating": 0.225
+    },
+    "B:GAPS384": {
+      "median_monotonic": false,
+      "share_images_violating": 0.9
+    },
+    "B:Masonry": {
+      "median_monotonic": true,
+      "share_images_violating": 0.025
+    },
+    "B:Volker": {
+      "median_monotonic": false,
+      "share_images_violating": 0.95
+    },
+    "C:CFD": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "C:Ceramic": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "C:Crack500": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "C:DeepCrack": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "C:GAPS384": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "C:Masonry": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "C:Volker": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "X:CFD": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "X:Ceramic": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "X:Crack500": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "X:DeepCrack": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "X:GAPS384": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "X:Masonry": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "X:Volker": {
+      "median_monotonic": true,
+      "share_images_violating": 0.0
+    },
+    "I:CFD": {
+      "median_monotonic": true,
+      "share_images_violating": 0.167
+    },
+    "I:Ceramic": {
+      "median_monotonic": false,
+      "share_images_violating": 0.45
+    },
+    "I:Crack500": {
+      "median_monotonic": true,
+      "share_images_violating": 0.3
+    },
+    "I:DeepCrack": {
+      "median_monotonic": true,
+      "share_images_violating": 0.225
+    },
+    "I:GAPS384": {
+      "median_monotonic": true,
+      "share_images_violating": 0.4
+    },
+    "I:Masonry": {
+      "median_monotonic": true,
+      "share_images_violating": 0.275
+    },
+    "I:Volker": {
+      "median_monotonic": false,
+      "share_images_violating": 0.475
+    }
+  },
+  "flags": [
+    "blur_crete under R at k=2 on CFD: ratio 0.53",
+    "blur_crete under R at k=4 on CFD: ratio 0.60",
+    "blur_crete under R at k=5 on CFD: ratio 0.88",
+    "blur_crete under R at k=2 on Ceramic: ratio 0.55",
+    "blur_crete under R at k=4 on Ceramic: ratio 0.57",
+    "blur_crete under R at k=5 on Ceramic: ratio 0.65",
+    "blur_crete under R at k=2 on Crack500: ratio 0.54",
+    "blur_crete under R at k=5 on Crack500: ratio 0.66",
+    "blur_crete under R at k=2 on DeepCrack: ratio 0.57",
+    "blur_crete under R at k=4 on DeepCrack: ratio 0.56",
+    "blur_crete under R at k=5 on DeepCrack: ratio 0.71",
+    "blur_crete under R at k=2 on GAPS384: ratio 0.52",
+    "blur_crete under R at k=4 on GAPS384: ratio 0.57",
+    "blur_crete under R at k=5 on GAPS384: ratio 1.19",
+    "blur_crete under X at k=2 on Masonry: ratio 1.09",
+    "blur_crete under X at k=3 on Masonry: ratio 0.68",
+    "blur_crete under X at k=4 on Masonry: ratio 0.53",
+    "blur_crete under X at k=5 on Masonry: ratio 0.51",
+    "blur_crete under R at k=2 on Masonry: ratio 0.53",
+    "blur_crete under R at k=5 on Masonry: ratio 0.57",
+    "blur_crete under R at k=2 on Volker: ratio 0.56",
+    "blur_crete under R at k=4 on Volker: ratio 0.59",
+    "blur_crete under R at k=5 on Volker: ratio 0.83",
+    "rms_contrast under B at k=2 on CFD: ratio 0.66",
+    "rms_contrast under B at k=3 on CFD: ratio 0.62",
+    "rms_contrast under B at k=4 on CFD: ratio 0.62",
+    "rms_contrast under B at k=5 on CFD: ratio 0.59",
+    "rms_contrast under X at k=2 on CFD: ratio 1.43",
+    "rms_contrast under X at k=3 on CFD: ratio 2.33",
+    "rms_contrast under X at k=4 on CFD: ratio 3.42",
+    "rms_contrast under X at k=5 on CFD: ratio 4.65",
+    "rms_contrast under I at k=2 on CFD: ratio 1.13",
+    "rms_contrast under I at k=3 on CFD: ratio 1.47",
+    "rms_contrast under I at k=4 on CFD: ratio 1.80",
+    "rms_contrast under I at k=5 on CFD: ratio 2.12",
+    "rms_contrast under R at k=2 on CFD: ratio 0.51",
+    "rms_contrast under X at k=3 on Ceramic: ratio 0.67",
+    "rms_contrast under X at k=4 on Ceramic: ratio 1.06",
+    "rms_contrast under X at k=5 on Ceramic: ratio 1.53",
+    "rms_contrast under I at k=5 on Ceramic: ratio 0.60",
+    "rms_contrast under B at k=2 on Crack500: ratio 0.51",
+    "rms_contrast under B at k=3 on Crack500: ratio 0.57",
+    "rms_contrast under B at k=4 on Crack500: ratio 0.62",
+    "rms_contrast under B at k=5 on Crack500: ratio 0.66",
+    "rms_contrast under X at k=4 on Crack500: ratio 0.64",
+    "rms_contrast under X at k=5 on Crack500: ratio 0.99",
+    "rms_contrast under X at k=3 on DeepCrack: ratio 0.74",
+    "rms_contrast under X at k=4 on DeepCrack: ratio 1.03",
+    "rms_contrast under X at k=5 on DeepCrack: ratio 1.49",
+    "rms_contrast under I at k=4 on DeepCrack: ratio 0.64",
+    "rms_contrast under I at k=5 on DeepCrack: ratio 0.78",
+    "rms_contrast under X at k=3 on GAPS384: ratio 0.58",
+    "rms_contrast under X at k=4 on GAPS384: ratio 0.86",
+    "rms_contrast under X at k=5 on GAPS384: ratio 1.26",
+    "rms_contrast under X at k=4 on Masonry: ratio 0.63",
+    "rms_contrast under X at k=5 on Masonry: ratio 0.92",
+    "rms_contrast under X at k=2 on Volker: ratio 1.31",
+    "rms_contrast under X at k=3 on Volker: ratio 2.11",
+    "rms_contrast under X at k=4 on Volker: ratio 3.04",
+    "rms_contrast under X at k=5 on Volker: ratio 4.09",
+    "rms_contrast under I at k=3 on Volker: ratio 0.87",
+    "rms_contrast under I at k=4 on Volker: ratio 1.34",
+    "rms_contrast under I at k=5 on Volker: ratio 1.75",
+    "noise_immerkaer under B at k=2 on CFD: ratio 1.34",
+    "noise_immerkaer under B at k=3 on CFD: ratio 0.77",
+    "noise_immerkaer under C at k=2 on CFD: ratio 0.81",
+    "noise_immerkaer under R at k=2 on CFD: ratio 0.91",
+    "noise_immerkaer under R at k=3 on CFD: ratio 0.55",
+    "noise_immerkaer under B at k=2 on Crack500: ratio 4.23",
+    "noise_immerkaer under B at k=3 on Crack500: ratio 2.29",
+    "noise_immerkaer under B at k=4 on Crack500: ratio 1.32",
+    "noise_immerkaer under B at k=5 on Crack500: ratio 0.80",
+    "noise_immerkaer under C at k=2 on Crack500: ratio 2.74",
+    "noise_immerkaer under C at k=3 on Crack500: ratio 1.51",
+    "noise_immerkaer under C at k=4 on Crack500: ratio 0.97",
+    "noise_immerkaer under C at k=5 on Crack500: ratio 0.66",
+    "noise_immerkaer under R at k=2 on Crack500: ratio 2.79",
+    "noise_immerkaer under R at k=3 on Crack500: ratio 1.60",
+    "noise_immerkaer under R at k=4 on Crack500: ratio 1.10",
+    "noise_immerkaer under R at k=5 on Crack500: ratio 0.77",
+    "noise_immerkaer under B at k=2 on DeepCrack: ratio 0.94",
+    "noise_immerkaer under B at k=3 on DeepCrack: ratio 0.63",
+    "noise_immerkaer under C at k=2 on DeepCrack: ratio 0.66",
+    "noise_immerkaer under R at k=2 on DeepCrack: ratio 0.62",
+    "noise_immerkaer under B at k=2 on GAPS384: ratio 2.44",
+    "noise_immerkaer under B at k=3 on GAPS384: ratio 1.37",
+    "noise_immerkaer under B at k=4 on GAPS384: ratio 0.81",
+    "noise_immerkaer under C at k=2 on GAPS384: ratio 1.53",
+    "noise_immerkaer under C at k=3 on GAPS384: ratio 0.89",
+    "noise_immerkaer under C at k=4 on GAPS384: ratio 0.60",
+    "noise_immerkaer under R at k=2 on GAPS384: ratio 1.63",
+    "noise_immerkaer under R at k=3 on GAPS384: ratio 0.98",
+    "noise_immerkaer under R at k=4 on GAPS384: ratio 0.69",
+    "noise_immerkaer under B at k=2 on Volker: ratio 0.57",
+    "lowfreq_var under C at k=2 on Ceramic: ratio 0.72",
+    "lowfreq_var under C at k=2 on GAPS384: ratio 0.84",
+    "lowfreq_var under C at k=3 on GAPS384: ratio 0.75",
+    "lowfreq_var under C at k=4 on GAPS384: ratio 0.60",
+    "lowfreq_var under C at k=5 on GAPS384: ratio 0.51",
+    "lowfreq_var under C at k=2 on Masonry: ratio 0.52",
+    "lowfreq_var under C at k=2 on Volker: ratio 0.65"
+  ],
+  "range": {
+    "B": {
+      "real_source_medians": {
+        "CFD": 0.2129,
+        "Ceramic": 0.367,
+        "Crack500": 0.3089,
+        "DeepCrack": 0.2678,
+        "GAPS384": 0.2122,
+        "Masonry": 0.4767,
+        "Volker": 0.2223
+      },
+      "top_dose_medians": {
+        "CFD": 0.5182,
+        "Ceramic": 0.8043,
+        "Crack500": 0.8156,
+        "DeepCrack": 0.8085,
+        "GAPS384": 0.4723,
+        "Masonry": 0.8392,
+        "Volker": 0.576
+      },
+      "top_dose_beyond_real_range": false
+    },
+    "C": {
+      "real_source_medians": {
+        "CFD": 0.0879,
+        "Ceramic": 0.178,
+        "Crack500": 0.2679,
+        "DeepCrack": 0.1857,
+        "GAPS384": 0.2612,
+        "Masonry": 0.244,
+        "Volker": 0.1015
+      },
+      "top_dose_medians": {
+        "CFD": 0.0163,
+        "Ceramic": 0.0335,
+        "Crack500": 0.0486,
+        "DeepCrack": 0.035,
+        "GAPS384": 0.0462,
+        "Masonry": 0.0424,
+        "Volker": 0.0182
+      },
+      "top_dose_beyond_real_range": true
+    },
+    "X": {
+      "real_source_medians": {
+        "CFD": 0.0191,
+        "Ceramic": 0.006,
+        "Crack500": 0.0384,
+        "DeepCrack": 0.0177,
+        "GAPS384": 0.0272,
+        "Masonry": 0.0058,
+        "Volker": 0.0112
+      },
+      "top_dose_medians": {
+        "CFD": 0.0818,
+        "Ceramic": 0.0772,
+        "Crack500": 0.086,
+        "DeepCrack": 0.0801,
+        "GAPS384": 0.0811,
+        "Masonry": 0.0766,
+        "Volker": 0.0801
+      },
+      "top_dose_beyond_real_range": true
+    },
+    "I": {
+      "real_source_medians": {
+        "CFD": 0.0009,
+        "Ceramic": 0.0062,
+        "Crack500": 0.0018,
+        "DeepCrack": 0.0025,
+        "GAPS384": 0.023,
+        "Masonry": 0.0058,
+        "Volker": 0.0033
+      },
+      "top_dose_medians": {
+        "CFD": 0.0438,
+        "Ceramic": 0.0393,
+        "Crack500": 0.036,
+        "DeepCrack": 0.0517,
+        "GAPS384": 0.0665,
+        "Masonry": 0.0467,
+        "Volker": 0.0457
+      },
+      "top_dose_beyond_real_range": true
+    }
+  }
+}

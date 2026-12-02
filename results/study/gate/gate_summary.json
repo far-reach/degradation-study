@@ -1,0 +1,9 @@
+{
+  "n": 4855,
+  "n_exact": 4855,
+  "n_mismatch": 0,
+  "n_fail_tolerance": 0,
+  "max_n_diff": 0,
+  "rule": "PRESPEC 1.4: dose 0 must reproduce the stored POD masks exactly",
+  "verdict": "PASS"
+}
